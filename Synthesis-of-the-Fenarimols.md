@@ -1,0 +1,1 @@
+More details will be posted here, but there is chemical detail in the [preprint](https://www.biorxiv.org/content/early/2018/02/02/258905) and in [Hung Duong's lab notebook](http://tinyurl.com/MyOS-HungELN).
