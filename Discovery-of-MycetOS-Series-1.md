@@ -1,0 +1,1 @@
+Summary of the discovery of the hits may be found in [the relevant preprint](https://www.biorxiv.org/content/early/2018/02/02/258905).
