@@ -1,0 +1,1 @@
+This wiki will eventually tell the Story So Far of the first series of compounds examined by the Open Source Mycetoma community (MycetOS), based on the fenarimols. At the moment the background may be viewed in this [preprint](https://www.biorxiv.org/content/early/2018/02/02/258905). The links to the right of this page can be used to navigate the Series 1 wiki.
