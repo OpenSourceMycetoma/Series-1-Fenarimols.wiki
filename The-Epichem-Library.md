@@ -1,0 +1,1 @@
+The Epichem library of fenarimols is described in the [preprint](https://www.biorxiv.org/content/early/2018/02/02/258905), but may be browsed within the [MycetOS Master List](http://tinyurl.com/MycetomaMols).
