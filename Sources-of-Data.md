@@ -3,3 +3,4 @@
 [Sydney Honours Student Hung Duong](https://tinyurl.com/MyOS-HungELN)
 
 ## Spreadsheets
+[MycetOS Master List](http://tinyurl.com/MycetomaMols)
