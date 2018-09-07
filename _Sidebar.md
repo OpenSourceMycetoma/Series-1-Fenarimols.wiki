@@ -3,7 +3,7 @@
 
 [[The Epichem Library]]
 
-[[Suspected Mechanism of Action]]
+[[Mechanism of Action]]
 
 [[Current Targets and Activities]]
 
