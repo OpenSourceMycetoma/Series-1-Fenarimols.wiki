@@ -2,5 +2,8 @@
 [Sydney Honours Student Matthew O'Dowd](https://tinyurl.com/MyOS-MattELN)<br>
 [Sydney Honours Student Hung Duong](https://tinyurl.com/MyOS-HungELN)
 
+## Reports
+[Sydney Honours Student Hung Duong Thesis and Talk Slides](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols/tree/master/Theses%20Reports%20Docs/Hung%20Duong%20Hons%20Thesis)
+
 ## Spreadsheets
 [MycetOS Master List](http://tinyurl.com/MycetomaMols)
