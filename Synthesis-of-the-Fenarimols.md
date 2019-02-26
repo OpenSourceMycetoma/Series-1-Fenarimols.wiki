@@ -1,1 +1,7 @@
 More details will be posted here, but there is chemical detail in the [preprint](https://www.biorxiv.org/content/early/2018/02/02/258905) and in [Hung Duong's lab notebook](http://tinyurl.com/MyOS-HungELN).
+
+
+
+![](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols/blob/master/Wiki%20Files/Fenarimol%20Synthetic%20Chem/Piperazine%20(EPL-BS0495)%20GitHub.png)
+
+The starting point of a multistep synthetic pathway of Fenarimols with an incorporated piperazine moiety is bromopyridine lithiation. The resulting organolithium reagent undergoes nucleophilic addition to a benzaldehyde to form the diarylalcohol (1). The alcohol is converted into an aryl chloride intermediate (2) by reaction with thionyl chloride and 2 is reacted immediately with Boc-piperazine to generate the diarylpiperazine (3). Deprotection is achieved with TFA to give a salt (4) which upon basification can react with an added chloroformate reagent to provide the final product (5). 
