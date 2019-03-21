@@ -1,5 +1,6 @@
 ## Lab Notebooks
-[Sydney Honours Student Matthew O'Dowd](https://tinyurl.com/MyOS-MattELN)<br> (No longer active in this project)
+[Sydney Honours Student Matthew O'Dowd](https://tinyurl.com/MyOS-MattELN) (No longer active in this project)
+
 [Sydney Honours Student Hung Duong](https://tinyurl.com/MyOS-HungELN)
 
 ## Reports
