@@ -8,4 +8,4 @@ The starting point of a multistep synthetic pathway of Fenarimols with an incorp
 
 
 Novel compounds more closely related to the fenarimol parent molecule may be prepared as shown in this example:
-![fenarimolparent](https://raw.githubusercontent.com/OpenSourceMycetoma/Series-1-Fenarimols/master/Wiki%20Files/Fenarimol%20Synthetic%20Chem/OSMYCFenarimolSynth.png)
+![fenarimolparent](https://raw.githubusercontent.com/OpenSourceMycetoma/Series-1-Fenarimols/master/Wiki%20Files/Fenarimol%20Synthetic%20Chem/OSMYCFenarimolSynth.svg)
