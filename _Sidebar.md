@@ -12,7 +12,7 @@
 [[Biological Data Not Yet Incorporated into Wiki]]
 
 ### Synthetic Chemistry
-[[Synthesis of the Fenarimols]]
+[[Synthetic Chemistry Overview]]
 
 [[Desirable Compounds Not Yet Synthesised]]
 
