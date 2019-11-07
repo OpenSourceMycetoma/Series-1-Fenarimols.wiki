@@ -7,5 +7,7 @@ More details will be posted here as time progresses, but there is chemical detai
 The starting point of a multistep synthetic pathway of Fenarimols with an incorporated piperazine moiety is bromopyridine lithiation. The resulting organolithium reagent undergoes nucleophilic addition to a benzaldehyde to form the diarylalcohol (1). The alcohol is converted into organochlorine intermediate (2) by reaction with thionyl chloride and 2 is reacted with mono-Boc-piperazine to generate the protected diarylpiperazine master precursor (3). Deprotection is achieved with TFA to give a salt (4) which upon freebasing with triethylamine/dichloromethane can react with an added (usually alkyl) chloroformate to provide the final product (5). 
 
 
-Novel compounds more closely related to the fenarimol parent molecule may be prepared as shown in this example:
+Novel compounds more closely related to the fenarimol parent molecule may be prepared as shown in this example: 
 ![fenarimolparent](https://raw.githubusercontent.com/OpenSourceMycetoma/Series-1-Fenarimols/master/Wiki%20Files/Fenarimol%20Synthetic%20Chem/OSMYCFenarimolSynth.svg)
+
+[lab notebook examples click here](https://au-mynotebook.labarchives.com/share/Hung%2520Duong%2520-%2520PhD/Ni41fDY4MTUwLzUvVHJlZU5vZGUvNDI4NzgyODc5N3wxNi41#)
