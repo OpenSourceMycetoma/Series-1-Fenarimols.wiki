@@ -11,3 +11,7 @@ Novel compounds more closely related to the fenarimol parent molecule may be pre
 ![fenarimolparent](https://raw.githubusercontent.com/OpenSourceMycetoma/Series-1-Fenarimols/master/Wiki%20Files/Fenarimol%20Synthetic%20Chem/OSMYCFenarimolSynth.svg)
 
 [For lab notebook examples of this click here!](https://au-mynotebook.labarchives.com/share/Hung%2520Duong%2520-%2520PhD/Ni41fDY4MTUwLzUvVHJlZU5vZGUvNDI4NzgyODc5N3wxNi41#)
+
+The precursor ketone for these compounds is 2 USD/gram so worth buying to save on expensive lithium reagents (one lithium step as opposed to two) 
+
+http://www.matrixscientific.com/076551.html
