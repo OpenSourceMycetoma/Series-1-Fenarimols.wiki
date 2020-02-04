@@ -3,4 +3,4 @@ Fenarimol and analogues of it are known to inhibit protozoal and fungal [CYP51A1
 * https://www.ncbi.nlm.nih.gov/pubmed/18372651
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3884847/
 
-In layman's terms the drugs we are developing are "supercharged" versions of the staple antifungal drug voriconazole.
+In layman's terms the drugs we are developing are "supercharged" versions of the staple antifungal drug voriconazole, that are able to kill the causative fungus better than voriconazole or fenarimol themselves. 
