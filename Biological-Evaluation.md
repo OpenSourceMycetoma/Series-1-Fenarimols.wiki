@@ -1,0 +1,1 @@
+<img src="Biological Evaluation/2019 Dmitrij Update Schemes/Active Fenarimol Scheme.png" align="centre" height="50%" width="85%"> </img>
