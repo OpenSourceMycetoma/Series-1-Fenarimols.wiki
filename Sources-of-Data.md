@@ -9,6 +9,8 @@
 
 [Dmitrij Melechov PhD ELN](https://tinyurl.com/MycetosDmitrij)
 
+[Kymberley Scroggie](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie)
+
 ## Reports
 [Sydney Honours Student Hung Duong Thesis and Talk Slides](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols/tree/master/Theses%20Reports%20Docs/Hung%20Duong%20Hons%20Thesis)
 
