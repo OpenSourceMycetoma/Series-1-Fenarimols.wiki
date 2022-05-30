@@ -2,3 +2,7 @@ Fenarimol and analogues of it are known to inhibit protozoal and fungal [CYP51A1
 
 * https://www.ncbi.nlm.nih.gov/pubmed/18372651
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3884847/
+
+### Homology Modelling (needs an update)
+Use of related protein structures/homology models to understand the fenarimol SAR has been discussed, e.g. [here](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols/issues/68) and [here](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols/issues/67#issuecomment-1024093383).
+
