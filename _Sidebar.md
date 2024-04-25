@@ -7,6 +7,8 @@
 
 [[Current Targets and Activities]]
 
+[[Desired compounds]]
+
 ### Structure-Activity Relationships
 
 [[Biological Data Not Yet Incorporated into Wiki]]
